@@ -1,0 +1,44 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/infra/prisma-client"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model SomeModel {
+  id      Int    @id @map("model_id")
+  field01 String @default("") @map("field_01") @db.VarChar(255)
+  field02 String @default("") @map("field_02") @db.VarChar(255)
+  field03 String @default("") @map("field_03") @db.VarChar(255)
+  field04 String @default("") @map("field_04") @db.VarChar(255)
+  field05 String @default("") @map("field_05") @db.VarChar(255)
+  field06 String @default("") @map("field_06") @db.VarChar(255)
+  field07 String @default("") @map("field_07") @db.VarChar(255)
+  field08 String @default("") @map("field_08") @db.VarChar(255)
+  field09 String @default("") @map("field_09") @db.VarChar(255)
+  field10 String @default("") @map("field_10") @db.VarChar(255)
+  field11 String @default("") @map("field_11") @db.VarChar(255)
+  field12 String @default("") @map("field_12") @db.VarChar(255)
+  field13 String @default("") @map("field_13") @db.VarChar(255)
+  field14 String @default("") @map("field_14") @db.VarChar(255)
+  field15 String @default("") @map("field_15") @db.VarChar(255)
+  field16 String @default("") @map("field_16") @db.VarChar(255)
+  field17 String @default("") @map("field_17") @db.VarChar(255)
+  field18 String @default("") @map("field_18") @db.VarChar(255)
+  field19 String @default("") @map("field_19") @db.VarChar(255)
+  field20 String @default("") @map("field_20") @db.VarChar(255)
+  field21 String @default("") @map("field_21") @db.VarChar(255)
+  field22 String @default("") @map("field_22") @db.VarChar(255)
+  field23 String @default("") @map("field_23") @db.VarChar(255)
+  field24 String @default("") @map("field_24") @db.VarChar(255)
+  field25 String @default("") @map("field_25") @db.VarChar(255)
+  field26 String @default("") @map("field_26") @db.VarChar(255)
+  field27 String @default("") @map("field_27") @db.VarChar(255)
+  field28 String @default("") @map("field_28") @db.VarChar(255)
+  field29 String @default("") @map("field_29") @db.VarChar(255)
+  field30 String @default("") @map("field_30") @db.VarChar(255)
+
+  @@map("some_model")
+}
